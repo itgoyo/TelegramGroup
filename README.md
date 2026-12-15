@@ -35,6 +35,7 @@
 
 | 名字 | 链接 | 功能描述 |
 | :--- | :---: | :--- |
+| **🚀 机场导航** | [@vpndaohang](https://www.vpndaohang.com) | 2026年最新低价高速机场推荐、机场大全、VPN导航、机场导航 |
 | **TelegramBot** | [@TelegramBot](https://github.com/itgoyo/TelegramBot) | 汇总常用的Telegram专门的机器人合集 |
 | **区块链技术交流群** | [@jmhbgroup](https://t.me/jmhbgroup) | 区块链技术交流 |
 | **能量机器人** | [@trxsosobot](https://t.me/trxsosobot) | 电报导航、能量闪兑、能量租赁、地址监听、ID查询、实时U价、自助开通电报会员(全网最便宜) |
