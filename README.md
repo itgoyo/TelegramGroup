@@ -428,6 +428,7 @@ I am requesting for removal of account limitations.
 | 创建临时邮箱机器人   | [@DropmailBot](https://t.me/DropmailBot)        | 临时邮箱顾名思义是个临时的匿名邮箱，可以用来保护个人隐私和防止垃圾邮件      |
 | 中文Telegram RSS机器人   | [@RustRssBot](https://t.me/RustRssBot)        | 中文 Telegram RSS 机器人     |
 | 解除频道消息在群组的置顶   | [@areply_bot](https://t.me/areply_bot)        | 自动解除频道消息在群组的同步置顶，附带群组日常维护常用小功能  |
+| Switchboard | [@SwitchboardManagerBot](https://t.me/SwitchboardManagerBot) | 创建你自己的 Telegram 机器人，由 Claude、ChatGPT、GrokBot 或 Muse 回答，免费且开源 |
 
 <a id="金融相关"></a>
 ## 金融相关
