@@ -20,6 +20,7 @@
 | **萝卜搜索** | [@Robosearchbot](https://t.me/Robosearchbot?start=7202424896) | 帮你发现有趣群组、频道、视频、音乐、电影、新闻 |
 | **积木搜索** | [@jimux](https://t.me/jimux?start=ref_7202424896) | 帮你发现有趣群组、频道、视频、音乐、电影、新闻 |
 | **微搜** | [@weiso](https://t.me/weiso?start=a_7202424896) | 帮你发现有趣群组、频道、视频、音乐、电影、新闻 |
+| **瞎搜** | [@xiasousouBot](https://t.me/xiasousouBot) | 发送关键词搜索群组、频道、视频、音乐、电影、新闻，支持类型筛选、群组导航与内联搜索，免费 |
 | ~~极搜JiSou~~| ~~[@jisou](https://t.me/jisou2?start=a_7202424896)~~ | 已注销 |
 | 账号星球 | [accountboy.com](https://accboy9tgge.acceboy.com/) | 海外账号：境外 Apple ID、Google 账号、Telegram、X（推特）、TikTok、Instagram、Facebook、Discord 等社交与通讯账号，优惠券：tgg666 |
 
