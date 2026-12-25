@@ -429,6 +429,20 @@ I am requesting for removal of account limitations.
 | 中文Telegram RSS机器人   | [@RustRssBot](https://t.me/RustRssBot)        | 中文 Telegram RSS 机器人     |
 | 解除频道消息在群组的置顶   | [@areply_bot](https://t.me/areply_bot)        | 自动解除频道消息在群组的同步置顶，附带群组日常维护常用小功能  |
 
+### 交易所
+
+| 名字 | 链接 | 功能描述 |
+| :--- | :---: | :--- |
+| 币安 | [https://www.binance.com](https://accounts.binance.com/zh-CN/register?ref=FANXIAN) | 全球交易量领先的综合型交易所，现货、合约、理财、Launchpool 等产品齐全 |
+| 欧易OKX | [https://www.okx.com](https://www.okx.com/zh-hans/join/50253981) | 头部综合交易所，现货、合约、理财与 Web3 钱包一体化，支持 OKX Boost 等活动 |
+| ByBit | [https://www.bybit.com](https://www.bybit.com/invite?ref=66QLX94) | 以永续合约起家的衍生品交易所，跟单交易、Launchpad 与理财功能完善 |
+| Bitget | [https://www.bitget.com](https://www.bitget.com/zh-CN/referral/register?clacCode=4BUM7GXX) | 主打合约与跟单交易的交易所，Launchpad、Launchpool 活动较多 |
+| Gate.io | [https://www.gatesee.com](https://www.gatenode.xyz/share/USDTOKOK) | 2013 年成立的老牌交易所，币种覆盖广，现货、合约与 Startup 打新齐全 |
+| 火币 | [https://www.htx.com](https://www.htx.com.am/invite/zh-cn/1f?invite_code=xpi6a223) | 2013 年成立的老牌交易所（现品牌 HTX），主流币现货与合约交易稳定 |
+| 抹茶 | [https://www.mexc.co](https://promote.mexc.com/r/wIE7fPvG) | 以新币上线快、币种数量多著称，现货与合约交易活跃 |
+| Web3撸空投 | [@tglukongtou](https://t.me/tglukongtou) | 致力于为您提供每日更新的加密货币空投项目信息、保姆级撸空投教程、钱包安全指南与行业动态。空投官网：[web3.0xnav.com](https://web3.0xnav.com) |
+| 加密货币交流群 | [@jmhbgroup](https://t.me/jmhbgroup) | 一起交流加密货币相关内容 |
+
 <a id="金融相关"></a>
 ## 金融相关
 
