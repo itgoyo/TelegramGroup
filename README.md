@@ -49,6 +49,8 @@
 | **阿里云高清视频** | [@aliyungaoqingshipin](https://t.me/aliyungaoqingshipin) | 阿里云盘分享交流频道，每个人在这里都可以找到和分享自己的资源 |
 | **科技第一线** | [@kejidiyixian](https://t.me/kejidiyixian) | 第一时间分享全网最热门科技新闻 |
 | **手机流量卡** | [官网](https://h5.lot-ml.com/ProductEn/Index/5d4a5a4cfae41cab) | 专注于三大运营商流量卡，所有产品均由运营商严格审核，品质有保障，频道:[@tgsim172](https://t.me/tgsim172) |
+| **No Limit AI 无限制大模型** | [@NoLimitAIHubBot](https://t.me/NoLimitAIHubBot) | 免注册体验无审查 AI 对话与高清生图，支持酒馆/API接入，频道 [@NoLimitAIHub](https://t.me/NoLimitAIHub) |
+
 
 <!-- NAV_START -->
 # **导航：** 
