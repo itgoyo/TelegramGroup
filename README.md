@@ -1121,6 +1121,7 @@ I am requesting for removal of account limitations.
 *   Nicegram:[https://t.me/nicegramapp](https://t.me/nicegramapp)
 *   Nicegram Dev:[https://t.me/nicegramdev](https://t.me/nicegramdev)
 *   PagerMaid-Modify Update:[https://t.me/PagerMaid_Modify](https://t.me/PagerMaid_Modify)
+*   NexusAI（ChatGPT & Claude 订阅价格核验、AI免费额度到期提醒与付款排障）:[https://t.me/wzrjjl](https://t.me/wzrjjl)
 
 <a id="媒体"></a>
 ### 媒体
