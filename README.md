@@ -49,6 +49,9 @@
 | **阿里云高清视频** | [@aliyungaoqingshipin](https://t.me/aliyungaoqingshipin) | 阿里云盘分享交流频道，每个人在这里都可以找到和分享自己的资源 |
 | **科技第一线** | [@kejidiyixian](https://t.me/kejidiyixian) | 第一时间分享全网最热门科技新闻 |
 | **手机流量卡** | [官网](https://h5.lot-ml.com/ProductEn/Index/5d4a5a4cfae41cab) | 专注于三大运营商流量卡，所有产品均由运营商严格审核，品质有保障，频道:[@tgsim172](https://t.me/tgsim172) |
+|**Main SMM**|[@MainSMMBot](https://t.me/MainSMMBot)|Telegram SMM panel bot: Telegram members/views, Instagram/YouTube growth services, USDT BEP20/TRC20, min $1, no UPI; [landing](https://mainsmm-landing.slotmarketapp.workers.dev/?src=github-telegramgroup)|
+|**GiftRateApp**|[@GiftRateApp](https://t.me/GiftRateApp)|Telegram gift/NFT below-market deal alerts, 24h free trial then $5/month|
+|**IshitaVermaBot**|[@IshitaVermaBot](https://t.me/IshitaVermaBot)|18+ Hindi AI dost/chat bot, free|
 
 <!-- NAV_START -->
 # **导航：** 
