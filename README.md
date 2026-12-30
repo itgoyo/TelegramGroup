@@ -1,7 +1,7 @@
 <div align="center">
 【电报推荐】10000+ 优质Telegram群组、Telegram频道推荐、频道和机器人，全网最全的电报导航，精心筛选，让您轻松玩转Telegram。<br>
  ❗️严禁中国大陆用户使用，请遵守当地法律法规，一切产生的法律问题，均与本项目无关❗️<br>
-<a href="https://x.com/itgoyo" title="X @itgoyo"><img src="https://img.shields.io/badge/X-@itgoyo-000000?style=flat-square&logo=x&logoColor=white" alt="X @itgoyo" height="26"></a>
+<a href="https://x.com/itgoyo" title="X @itgoyo"><img src="https://img.shields.io/badge/-@itgoyo-000000?style=flat-square&logo=x&logoColor=white" alt="X @itgoyo"></a>
 </div>
 
 <a id="搜索机器人"></a>
